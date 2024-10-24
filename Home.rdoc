@@ -1,19 +1,4 @@
----
-title: "Calculadora de Tamaño Muestral y Estimación de Costos"
-author: "Diego Bernardo Meza"
-output: 
-  html_document:
-    self_contained: true
-runtime: shiny
----
 
-## Introducción
-
-La estadística es una herramienta esencial en la investigación y la toma de decisiones informadas. Uno de los desafíos más comunes en estudios estadísticos es determinar el tamaño de muestra adecuado para obtener resultados representativos y confiables.
-
-## Parámetros de Entrada
-
-```{r, echo=FALSE, warning=FALSE}
 # Cargar librerías necesarias
 library(shiny)
 library(leaflet)
@@ -256,7 +241,6 @@ server <- function(input, output, session) {
 # Ejecutar la aplicación Shiny
 shinyApp(ui = ui, server = server)
 
-```
 
 
 
